@@ -33,20 +33,44 @@
         <p class="lead">A moment to pause before reading YouTube comments.<br>
           Learn about the purpose, features, and current scope of こめんとみまもり Live v0.2.0 BETA.</p>
         <dl class="page-meta">
-          <div><dt>Last updated</dt><dd><time datetime="2026-11-27">November 27, 2026</time></dd></div>
+          <div><dt>Last updated</dt><dd><time datetime="2026-12-24">December 24, 2026</time></dd></div>
           <div><dt>Extension version</dt><dd>v0.2.0 BETA</dd></div>
         </dl>
         <aside class="notice" aria-label="About the BETA version">
           <p><strong>About the BETA version</strong></p>
           <p>This Google Chrome extension is a BETA version still in development.<br>
-            It is not currently available to the general public through the Chrome Web Store.<br>
+            It is not currently available to the general public through the Chrome Web Store. Preparations are underway for a limited release.<br>
             Features and instructions may change.</p>
+          <p>This documentation also includes information about features planned for the next BETA version.</p>
         </aside>
       </header>
+
+      <section aria-labelledby="intro-video">
+        <h2 id="intro-video">Introduction Video</h2>
+        <article class="manual-video" data-video-id="VtL_kdG78VE" aria-labelledby="intro-video-title">
+          <h3 id="intro-video-title">Introducing こめんとみまもり Live BETA</h3>
+          <p>This video introduces the purpose, main features, and basic usage of こめんとみまもり Live BETA.</p>
+          <p>Click the “Show Video” button to connect to YouTube and display the video. The embedded video uses YouTube's Privacy Enhanced Mode.</p>
+          <p>The video does not play automatically. Once the player is displayed, select its play button to watch the video.</p>
+          <p>Some screens and instructions may differ from the current BETA version.</p>
+          <p>This video is in Japanese. English subtitles have not been provided by the developer. Where available, you can use the caption and auto-translate options in the YouTube player settings.</p>
+          <div class="manual-video-stage">
+            <div class="manual-video-placeholder">
+              <div class="manual-video-action" hidden>
+                <button type="button" class="manual-video-button" aria-label="Show Video (Introducing こめんとみまもり Live BETA)" aria-describedby="intro-video-connection">Show Video</button>
+                <p id="intro-video-connection">This connects to YouTube.</p>
+              </div>
+              <p class="manual-video-fallback">If you cannot display the video here, watch it directly on YouTube.</p>
+            </div>
+          </div>
+          <p class="manual-video-link"><a href="https://youtu.be/VtL_kdG78VE" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube (Introducing こめんとみまもり Live BETA, opens in a new tab)">Watch on YouTube</a> (opens in a new tab)</p>
+        </article>
+      </section>
 
       <nav class="toc" aria-labelledby="toc-title">
         <h2 id="toc-title">On this page</h2>
         <ol>
+            <li><a href="#intro-video">Introduction Video</a></li>
             <li><a href="#overview">What is こめんとみまもり Live?</a></li>
             <li><a href="#features">Main features</a></li>
             <li><a href="#demo-videos">Video Demonstrations</a></li>
@@ -79,6 +103,10 @@
         <p class="note">Turning “Pause for Saved Words” OFF stops the pause for your saved words.<br>
           Standard Pause continues to check for the 13 standard words and phrases.</p>
         <p>See the <a href="manual.html" target="_blank" rel="noopener noreferrer" aria-label="User Guide (opens in a new tab)">User Guide</a> for basic steps with images and demonstration videos, and the <a href="privacy.html" target="_blank" rel="noopener noreferrer" aria-label="Privacy Policy (opens in a new tab)">Privacy Policy</a> for information about data handling.</p>
+        <h3>Planned improvement in the next BETA version</h3>
+        <p>When a comment on a regular YouTube video or YouTube Shorts is edited and the extension cannot continue checking whether it needs a pause before viewing, the next BETA version is planned to keep the comment hidden and offer an option to reload the page.</p>
+        <p>You can choose whether to check the comment again.</p>
+        <p>For more information, see the <a href="manual.html#comment-reload-notice">User Guide</a>.</p>
       </section>
 
       <section aria-labelledby="demo-videos">
@@ -163,6 +191,7 @@
           <li>The extension may hide comments that do not need a pause or miss comments that do.</li>
           <li>Changes to YouTube’s page structure may prevent the extension from working correctly.</li>
           <li>The pause is not guaranteed to work for every comment or every way comments appear. Comment text may be visible briefly, including when you first open a page or comments panel.</li>
+          <li>When the extension is updated, the pause may stop appearing on YouTube pages that were already open before the update. If you notice that the extension has been updated, reload or reopen the affected YouTube pages before reading comments.</li>
         </ul>
         <p>When you save changes to the settings for your saved words or to your display language, the extension tries to update open, supported comment sections.<br>
           Updates may take time or fail to appear on some screens.<br>

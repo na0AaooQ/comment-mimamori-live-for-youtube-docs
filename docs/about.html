@@ -33,20 +33,44 @@
         <p class="lead">YouTubeのコメントを読む前に、心のワンクッションを。<br>
           「こめんとみまもり Live」v0.2.0 BETAの目的・主な機能と、現在の対応範囲をご案内します。</p>
         <dl class="page-meta">
-          <div><dt>最終更新日</dt><dd><time datetime="2026-11-27">2026年11月27日</time></dd></div>
+          <div><dt>最終更新日</dt><dd><time datetime="2026-12-24">2026年12月24日</time></dd></div>
           <div><dt>対象バージョン</dt><dd>v0.2.0 BETA</dd></div>
         </dl>
         <aside class="notice" aria-label="開発中のBETA版について">
           <p><strong>開発中のBETA版について</strong></p>
           <p>このGoogle Chrome 拡張機能は開発中のBETA版です。<br>
-            現在、Chrome ウェブストアでの一般公開は行っていません。<br>
+            現在、Chrome ウェブストアでの一般公開は行っていません。限定公開に向けて準備を進めています。<br>
             機能や操作方法は今後変更する場合があります。</p>
+          <p>本資料には、次回BETA版で追加予定の機能に関する説明も含まれています。</p>
         </aside>
       </header>
+
+      <section aria-labelledby="intro-video">
+        <h2 id="intro-video">ご紹介動画</h2>
+        <article class="manual-video" data-video-id="VtL_kdG78VE" aria-labelledby="intro-video-title">
+          <h3 id="intro-video-title">「こめんとみまもり Live」BETA版のご紹介</h3>
+          <p>「こめんとみまもり Live」BETA版の目的や主な機能、基本的な使い方をご紹介します。</p>
+          <p>動画を表示するボタンをクリックすると、YouTubeへ接続し、YouTube動画を表示します。動画の埋め込みには、YouTubeのプライバシー強化モードを使用しています。</p>
+          <p>動画は自動再生されません。表示後に、YouTubeプレーヤーの再生ボタンを押してご覧ください。</p>
+          <p>動画内の画面や操作方法は、現在のBETA版と一部異なる場合があります。</p>
+          <p>この動画は日本語です。字幕や自動翻訳は、利用可能な場合にYouTubeプレーヤーの設定から選択できます。</p>
+          <div class="manual-video-stage">
+            <div class="manual-video-placeholder">
+              <div class="manual-video-action" hidden>
+                <button type="button" class="manual-video-button" aria-label="動画を表示する（「こめんとみまもり Live」BETA版のご紹介）" aria-describedby="intro-video-connection">動画を表示する</button>
+                <p id="intro-video-connection">操作後にYouTubeへ接続します</p>
+              </div>
+              <p class="manual-video-fallback">動画を表示できない場合は、YouTubeで直接ご覧ください。</p>
+            </div>
+          </div>
+          <p class="manual-video-link"><a href="https://youtu.be/VtL_kdG78VE" target="_blank" rel="noopener noreferrer" aria-label="YouTubeで動画を見る（「こめんとみまもり Live」BETA版のご紹介、別タブで開きます）">YouTubeで動画を見る</a>（別タブで開きます）</p>
+        </article>
+      </section>
 
       <nav class="toc" aria-labelledby="toc-title">
         <h2 id="toc-title">目次</h2>
         <ol>
+            <li><a href="#intro-video">ご紹介動画</a></li>
             <li><a href="#overview">こめんとみまもり Liveとは</a></li>
             <li><a href="#features">主な機能</a></li>
             <li><a href="#demo-videos">操作イメージ動画</a></li>
@@ -79,6 +103,10 @@
         <p class="note">「登録した言葉へのワンクッション」をOFFにすると、登録した言葉によるワンクッションが止まります。<br>
           標準の13個の言葉によるワンクッションは引き続き有効です。</p>
         <p>画像と操作イメージ動画による基本操作の説明は<a href="manual.html" target="_blank" rel="noopener noreferrer" aria-label="操作マニュアル（別タブで開きます）">操作マニュアル</a>、データの取り扱いは<a href="privacy.html" target="_blank" rel="noopener noreferrer" aria-label="プライバシーポリシー（別タブで開きます）">プライバシーポリシー</a>をご覧ください。</p>
+        <h3>次回BETA版での改善予定</h3>
+        <p>通常動画やYouTube Shortsのコメントが編集され、コメントの確認（ワンクッションの判定）を続けられなくなった場合に、コメントの内容を隠したまま、ページの再読み込みをご案内する改善を予定しています。</p>
+        <p>コメントを確認し直すかどうかは、利用者様ご自身で選択できます。</p>
+        <p>詳しくは、<a href="manual.html#comment-reload-notice">操作マニュアル</a>をご覧ください。</p>
       </section>
 
       <section aria-labelledby="demo-videos">
@@ -163,6 +191,7 @@
           <li>ワンクッションが不要なコメントを隠したり、必要なコメントを見逃したりする場合があります。</li>
           <li>YouTube側の画面構造の変更などにより、正常に動作しない可能性があります。</li>
           <li>すべてのコメントにワンクッションが機能する保証はありません。ページやコメント欄を開いた直後などに、コメントの内容が一時的に見える可能性があります。</li>
+          <li>拡張機能の更新時には、更新前から開いていたYouTubeページで、ワンクッションが表示されなくなる場合があります。拡張機能が更新されたことに気づいた場合は、コメントを読む前に、対象のYouTubeページを再読み込みするか、閉じて開き直してください。</li>
         </ul>
         <p>登録した言葉の設定や表示言語を保存すると、開いている対象のコメント欄への反映を試みます。<br>
           すべての画面に変更が反映される保証はなく、反映までにかかる時間も確約できません。<br>

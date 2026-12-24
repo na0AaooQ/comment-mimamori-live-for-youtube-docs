@@ -129,7 +129,7 @@ function initializeImageLightbox() {
 function initializeVideos() {
   if (location.protocol !== "https:" && location.protocol !== "http:") return;
 
-  const approvedIds = new Set(["lO5F2GKgUY8", "ha44KRAgjh4", "zoMa8pCGfPg"]);
+  const approvedIds = new Set(["lO5F2GKgUY8", "ha44KRAgjh4", "zoMa8pCGfPg", "VtL_kdG78VE"]);
   for (const video of document.querySelectorAll(".manual-video")) {
     const id = video.dataset.videoId;
     const title = video.querySelector("h3")?.textContent.trim();

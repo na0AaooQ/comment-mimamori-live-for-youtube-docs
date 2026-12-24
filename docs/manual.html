@@ -32,20 +32,44 @@
         <h1>操作マニュアル</h1>
         <p class="lead">「こめんとみまもり Live」v0.2.0 BETAの設定画面、言葉の登録、ワンクッション、バックアップの基本操作を画像と動画でご案内します。</p>
         <dl class="page-meta">
-          <div><dt>最終更新日</dt><dd><time datetime="2026-11-27">2026年11月27日</time></dd></div>
+          <div><dt>最終更新日</dt><dd><time datetime="2026-12-24">2026年12月24日</time></dd></div>
           <div><dt>対象バージョン</dt><dd>v0.2.0 BETA</dd></div>
         </dl>
         <aside class="notice" aria-label="開発中のBETA版について">
           <p><strong>開発中のBETA版について</strong></p>
           <p>このGoogle Chrome 拡張機能は開発中のBETA版です。<br>
-            現在、Chrome ウェブストアでの一般公開は行っていません。<br>
+            現在、Chrome ウェブストアでの一般公開は行っていません。限定公開に向けて準備を進めています。<br>
             機能や操作方法は今後変更する場合があります。</p>
+          <p>本資料には、次回BETA版で追加予定の機能に関する説明も含まれています。</p>
         </aside>
       </header>
+
+      <section aria-labelledby="intro-video">
+        <h2 id="intro-video">ご紹介動画</h2>
+        <article class="manual-video" data-video-id="VtL_kdG78VE" aria-labelledby="intro-video-title">
+          <h3 id="intro-video-title">「こめんとみまもり Live」BETA版のご紹介</h3>
+          <p>「こめんとみまもり Live」BETA版の目的や主な機能、基本的な使い方をご紹介します。</p>
+          <p>動画を表示するボタンをクリックすると、YouTubeへ接続し、YouTube動画を表示します。動画の埋め込みには、YouTubeのプライバシー強化モードを使用しています。</p>
+          <p>動画は自動再生されません。表示後に、YouTubeプレーヤーの再生ボタンを押してご覧ください。</p>
+          <p>動画内の画面や操作方法は、現在のBETA版と一部異なる場合があります。</p>
+          <p>この動画は日本語です。字幕や自動翻訳は、利用可能な場合にYouTubeプレーヤーの設定から選択できます。</p>
+          <div class="manual-video-stage">
+            <div class="manual-video-placeholder">
+              <div class="manual-video-action" hidden>
+                <button type="button" class="manual-video-button" aria-label="動画を表示する（「こめんとみまもり Live」BETA版のご紹介）" aria-describedby="intro-video-connection">動画を表示する</button>
+                <p id="intro-video-connection">操作後にYouTubeへ接続します</p>
+              </div>
+              <p class="manual-video-fallback">動画を表示できない場合は、YouTubeで直接ご覧ください。</p>
+            </div>
+          </div>
+          <p class="manual-video-link"><a href="https://youtu.be/VtL_kdG78VE" target="_blank" rel="noopener noreferrer" aria-label="YouTubeで動画を見る（「こめんとみまもり Live」BETA版のご紹介、別タブで開きます）">YouTubeで動画を見る</a>（別タブで開きます）</p>
+        </article>
+      </section>
 
       <nav class="toc" aria-labelledby="toc-title">
         <h2 id="toc-title">目次</h2>
         <ol>
+            <li><a href="#intro-video">ご紹介動画</a></li>
             <li><a href="#getting-started">はじめに</a></li>
             <li><a href="#demo-videos">操作イメージ動画</a></li>
             <li><a href="#popup">「こめんとみまもり Live」の設定画面を開く</a></li>
@@ -288,6 +312,7 @@
           コメントの確認が再開されない場合や再読み込みの案内が出た場合は、ページを再読み込みしてください。<br>
           返信は対象外です。対応を確認していない画面構成もあります。</p>
         <p>Shortsでの操作は、<a href="#shorts-comments">YouTube Shorts（YouTube ショート動画）のコメント欄</a>をご覧ください。</p>
+        <p>次回BETA版で追加予定のコメント編集後の再読み込み案内については、「<a href="#comment-reload-notice">コメントの確認を続けられない場合</a>」をご覧ください。</p>
       </section>
 
       <section aria-labelledby="shorts-comments">
@@ -311,6 +336,7 @@
             alt="Shortsのコメント欄に表示された「テストコメント1」">
           <figcaption>「内容を見る」をクリックすると、選択したコメントの本文が表示されます。</figcaption>
         </figure>
+        <p>次回BETA版で追加予定のコメント編集後の再読み込み案内については、「<a href="#comment-reload-notice">コメントの確認を続けられない場合</a>」をご覧ください。</p>
       </section>
 
       <section aria-labelledby="studio-comments">
@@ -504,7 +530,7 @@
           <li>登録した言葉の設定が保存されたか確認できないという案内が出た場合は、開いている対象のYouTubeライブチャット、通常動画、Shorts、Studioのコメント画面をすべて閉じてください。<br>
             その後、設定画面を再読み込みし、保存内容を確認してください。</li>
           <li>表示言語の保存結果が不明な場合は、設定画面を再読み込みし、表示言語を確認してください。</li>
-          <li>開発版のプログラムを更新した場合は、Chromeの「拡張機能を管理」でこの拡張機能を再読み込みしてから、対象のYouTubeページを再読み込みするか、閉じて開き直してください。</li>
+          <li>拡張機能の更新時には、更新前から開いていたYouTubeページで、ワンクッションが表示されなくなる場合があります。拡張機能が更新されたことに気づいた場合は、コメントを読む前に、対象のYouTubeページを再読み込みするか、閉じて開き直してください。</li>
           <li><a href="about.html#scope" target="_blank" rel="noopener noreferrer" aria-label="現在の対象範囲（別タブで開きます）">現在の対象範囲</a>を確認してください。<br>
             返信やSuper Chatなどは対象外または未検証です。</li>
           <li>YouTube側の画面変更が影響している可能性もあります。<br>
@@ -512,6 +538,31 @@
         </ul>
         <p>ワンクッションが表示されないことは、そのコメントが安全であることを意味しません。<br>
           動作に不安がある場合は、コメントから離れることも選べます。</p>
+
+        <section id="comment-reload-notice" aria-labelledby="comment-reload-notice-title">
+          <p><strong>次回BETA版で追加予定</strong></p>
+          <h3 id="comment-reload-notice-title">コメントの確認を続けられない場合</h3>
+          <p>通常動画やYouTube Shortsで、コメントの編集後にワンクッションの判定を続けられない場合、コメントの内容を隠したまま、次の案内が表示されることがあります。</p>
+          <div class="notice">
+            <p><strong>実際の表示メッセージ</strong><br>
+              このコメントの確認（ワンクッションの判定）を続けられませんでした。コメントを確認し直すには、ページを再読み込みしてください。</p>
+            <p><strong>実際のボタン名</strong><br>
+              ページを再読み込み</p>
+          </div>
+          <figure class="manual-figure">
+            <img src="assets/img/manual/IMG-12_reload-page-guidance-001_JP.png" width="1436" height="280" loading="lazy" decoding="async"
+              alt="通常動画のコメント欄に表示された再読み込み案内と「ページを再読み込み」ボタン">
+            <figcaption>通常動画のコメント欄に表示された再読み込み案内の例です。</figcaption>
+          </figure>
+          <p>コメントを確認し直したい場合は、次の手順で操作してください。</p>
+          <ol class="steps">
+            <li>「ページを再読み込み」ボタンを押します。</li>
+            <li>YouTube Shortsの場合は、再読み込み後にコメント欄を開いてください。</li>
+            <li>コメントが再び判定され、ワンクッションが表示された場合は、必要に応じて「内容を見る」を押してください。</li>
+          </ol>
+          <p>ページは自動的には再読み込みされません。コメントを確認しないことも選択できます。</p>
+          <p>再読み込みしても正常に動作しない場合や、動作に不安がある場合は、コメントから離れることも選べます。</p>
+        </section>
       </section>
 
       <p class="back-to-top"><a href="#main-content">ページ上部へ戻る ↑</a></p>
