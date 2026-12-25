@@ -350,19 +350,37 @@ code {
   }
 
   .brand-row {
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    reading-flow: grid-rows;
   }
 
   .brand {
+    justify-self: start;
     font-size: 1.125rem;
   }
 
-  .page-nav ul {
-    gap: 4px;
+  .brand-row .language-nav {
+    grid-row: 1;
+    justify-content: flex-end;
+  }
+
+  .page-nav ul,
+  .site-footer .page-nav ul {
+    gap: 4px 2px;
   }
 
   .page-nav a {
-    padding-inline: 8px;
+    padding-inline: 2px;
+  }
+
+  .page-nav a:focus-visible {
+    outline-offset: 0;
+  }
+
+  .page-nav a:lang(ja) {
+    font-size: clamp(0.8rem, 3.55vw, 0.9375rem);
   }
 
   .page-intro,
