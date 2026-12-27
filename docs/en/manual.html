@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Use images and videos to learn how to open settings, save words, use the pause, and back up settings in こめんとみまもり Live v0.2.0 BETA.">
+    <meta name="description" content="Use images and videos to learn how to install the extension, open settings, save words, use the pause, and back up settings in こめんとみまもり Live v0.2.1 BETA.">
     <title>User Guide | こめんとみまもり Live</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="alternate" hreflang="ja" href="../manual.html">
@@ -30,17 +30,16 @@
       <header class="page-intro">
         <p class="eyebrow">USER DOCUMENTATION</p>
         <h1>User Guide</h1>
-        <p class="lead">Use images and videos to learn how to open settings, save words, use the pause, and back up settings in こめんとみまもり Live v0.2.0 BETA.</p>
+        <p class="lead">Use images and videos to learn how to install the extension, open settings, save words, use the pause, and back up settings in こめんとみまもり Live v0.2.1 BETA.</p>
         <dl class="page-meta">
-          <div><dt>Last updated</dt><dd><time datetime="2026-12-24">December 24, 2026</time></dd></div>
-          <div><dt>Extension version</dt><dd>v0.2.0 BETA</dd></div>
+          <div><dt>Last updated</dt><dd><time datetime="2026-12-27">December 27, 2026</time></dd></div>
+          <div><dt>Extension version</dt><dd>v0.2.1 BETA</dd></div>
         </dl>
         <aside class="notice" aria-label="About the BETA version">
           <p><strong>About the BETA version</strong></p>
           <p>This Google Chrome extension is a BETA version still in development.<br>
-            It is not currently available to the general public through the Chrome Web Store. Preparations are underway for a limited release.<br>
-            Features and instructions may change.</p>
-          <p>This documentation also includes information about features planned for the next BETA version.</p>
+            It is currently available in Japan as an unlisted extension on the Chrome Web Store.<br>
+            Features and instructions may change in the future.</p>
         </aside>
       </header>
 
@@ -71,6 +70,7 @@
         <ol>
             <li><a href="#intro-video">Introduction Video</a></li>
             <li><a href="#getting-started">Before you begin</a></li>
+            <li><a href="#install">Install the Extension</a></li>
             <li><a href="#demo-videos">Video Demonstrations</a></li>
             <li><a href="#popup">Open settings for こめんとみまもり Live</a></li>
             <li><a href="#options">Settings and display language</a></li>
@@ -90,18 +90,46 @@
 
       <section aria-labelledby="getting-started">
         <h2 id="getting-started">Before you begin</h2>
-        <p>This guide explains how to use v0.2.0 BETA of the こめんとみまもり Live Google Chrome extension.<br>
-          It assumes you have already loaded the extension in Chrome.</p>
+        <p>This guide explains how to install and use v0.2.1 BETA of the こめんとみまもり Live Google Chrome extension.</p>
         <p>The Google Chrome extension covers regular messages in YouTube live stream comments (Live Chat).<br>
           On regular videos, YouTube Shorts, and individual video comments pages in YouTube Studio, it covers comments that are not replies on supported layouts.<br>
           The extension uses the same rules in all four places to check for the 13 standard words and phrases and any saved words you’ve turned on.<br>
           The extension’s interface supports Japanese and English.<br>
           Replies, Super Chat, and similar messages are outside the scope, and unfamiliar page layouts are unverified.<br>
           See the <a href="about.html#scope" target="_blank" rel="noopener noreferrer" aria-label="current scope (opens in a new tab)">current scope</a>.</p>
+        <p>Some screenshots in this guide are from earlier BETA versions. Screen layouts and wording may differ slightly from the current version.</p>
         <div class="manual-image-instructions" hidden>
           <p>Select an image to enlarge it. Red outlines indicate the main areas to interact with or check.</p>
           <p>You can also use your keyboard. Focus an image and press Enter or Space to enlarge it. Press Esc to close it.</p>
         </div>
+      </section>
+
+      <section aria-labelledby="install">
+        <h2 id="install">Install the Extension</h2>
+        <ol class="steps">
+          <li>Open the <a href="https://chromewebstore.google.com/detail/nokcioihdchjidpiikdccjjjhekfhecl?utm_source=item-share-cb" target="_blank" rel="noopener noreferrer" aria-label="Chrome Web Store listing (opens in a new tab)">Chrome Web Store listing</a> in Google Chrome.</li>
+          <li>Select “Add to Chrome”.</li>
+          <li>Review the requested permissions. If you agree, select “Add extension”.</li>
+          <li>Check that “こめんとみまもり Live BETA” appears in Chrome’s Extensions menu.</li>
+          <li>Follow the steps to <a href="#popup">open Settings</a>. Pinning the extension to the toolbar is optional.</li>
+        </ol>
+        <p>Screens and button labels may vary depending on your Chrome version and display language.</p>
+        <article class="manual-video" data-video-id="hK-oyRJ6OAo" aria-labelledby="install-video-title">
+          <h3 id="install-video-title">Installation Video</h3>
+          <p>This video is in Japanese.</p>
+          <p>Showing the video connects to YouTube. The embedded video uses YouTube's Privacy Enhanced Mode.</p>
+          <p>The video does not play automatically. Once the player is displayed, select its play button to watch the video.</p>
+          <div class="manual-video-stage">
+            <div class="manual-video-placeholder">
+              <div class="manual-video-action" hidden>
+                <button type="button" class="manual-video-button" aria-label="Show Video (Installation Video)" aria-describedby="install-video-connection">Show Video</button>
+                <p id="install-video-connection">This connects to YouTube.</p>
+              </div>
+              <p class="manual-video-fallback">If you cannot display the video here, watch it directly on YouTube.</p>
+            </div>
+          </div>
+          <p class="manual-video-link"><a href="https://youtu.be/hK-oyRJ6OAo" target="_blank" rel="noopener noreferrer" aria-label="Watch on YouTube (Installation Video, opens in a new tab)">Watch on YouTube</a> (opens in a new tab)</p>
+        </article>
       </section>
 
       <section aria-labelledby="demo-videos">
@@ -311,10 +339,10 @@
           <figcaption>The selected comment becomes visible.</figcaption>
         </figure>
         <p>When you switch videos without reloading on a supported page, the extension clears any reveals made with “View Comment” on the previous video and tries to resume checking comments on the new video.<br>
-          If the extension does not resume checking comments, or you see a reload prompt, reload the page.<br>
+          If the extension does not resume checking comments or you see a reload prompt, you can reload the page if needed.<br>
           Replies are outside the scope. Some layouts have yet to be verified.</p>
         <p>For Shorts, see <a href="#shorts-comments">Use the pause in YouTube Shorts comments</a>.</p>
-        <p>For information about the reload notice for edited comments planned for the next BETA version, see “<a href="#comment-reload-notice">When a comment check cannot continue</a>”.</p>
+        <p>For information about the reload notice after a comment is edited, see “<a href="#comment-reload-notice">When a comment check cannot continue</a>”.</p>
       </section>
 
       <section aria-labelledby="shorts-comments">
@@ -326,7 +354,7 @@
           <li>To read a hidden comment, select <strong>“View Comment”</strong> for that comment. Only the selected comment is revealed.</li>
           <li>If you close and reopen the comments panel, the extension checks the comments again using your current settings. Comments you previously revealed are hidden again if they still need a pause.</li>
         </ol>
-        <p>If changes to your settings do not appear, or you see a message asking you to reload, reload the YouTube Shorts page.</p>
+        <p>If changes to your settings do not appear or you see a reload prompt, you can reload the YouTube Shorts page if needed.</p>
         <p>Replies are not currently covered by the pause feature.</p>
         <figure class="manual-figure">
           <img src="../assets/img/manual/IMG-06_shorts-comments-cushion_003_EN.png" width="2502" height="1602" loading="lazy" decoding="async"
@@ -338,7 +366,7 @@
             alt="Shorts comment panel showing the revealed Japanese test comment">
           <figcaption>Select “View Comment” to reveal the selected comment.</figcaption>
         </figure>
-        <p>For information about the reload notice for edited comments planned for the next BETA version, see “<a href="#comment-reload-notice">When a comment check cannot continue</a>”.</p>
+        <p>For information about the reload notice after a comment is edited, see “<a href="#comment-reload-notice">When a comment check cannot continue</a>”.</p>
       </section>
 
       <section aria-labelledby="studio-comments">
@@ -526,8 +554,8 @@
         <ul>
           <li>If changes to the settings for words you added under “Words I'd Rather Avoid” or to your display language do not appear after saving, close and reopen the affected Live Chat or Shorts comments panel, or reload the affected page.<br>
             If the pop-up’s language does not change, reopen it.</li>
-          <li>If comments stay hidden and you see a reload prompt, follow it to reload the page.<br>
-            If the extension does not resume checking comments after you switch regular videos, or Studio prompts you to reload after switching videos, reload the page and check the current video’s comments.</li>
+          <li>If comments stay hidden and you see a reload prompt, you can reload the page if you want to check the comments again.<br>
+            If the extension does not resume checking comments after you switch regular videos, or Studio prompts you to reload after switching videos, you can reload the page to check the current video’s comments.</li>
           <li>If the Settings page says it could not confirm whether changes to your saved words were saved, close all open YouTube Live Chats and supported comment screens for regular videos, Shorts, and Studio.<br>
             Then reload the Settings page and check what was saved.</li>
           <li>If you are unsure whether your display language was saved, reload the Settings page to check the preference.</li>
@@ -541,9 +569,8 @@
           If you are unsure about the Google Chrome extension’s behavior, you can choose to step away from the comments.</p>
 
         <section id="comment-reload-notice" aria-labelledby="comment-reload-notice-title">
-          <p><strong>Planned for the next BETA version</strong></p>
           <h3 id="comment-reload-notice-title">When a comment check cannot continue</h3>
-          <p>On regular YouTube videos and YouTube Shorts, if the extension cannot continue checking whether an edited comment needs a pause before viewing, the comment may remain hidden and the following notice may appear.</p>
+          <p>In v0.2.1 BETA, if the extension cannot continue checking whether an edited comment needs a pause before viewing on a regular YouTube video or YouTube Shorts, it may show the following notice while keeping the comment hidden.</p>
           <div class="notice">
             <p><strong>Message shown in the extension</strong><br>
               We couldn't continue checking whether this comment needs a pause before viewing. Reload the page to try again.</p>
@@ -558,7 +585,7 @@
           <p>If you would like to check the comment again:</p>
           <ol class="steps">
             <li>Select “Reload page”.</li>
-            <li>On YouTube Shorts, open the comments panel again after reloading.</li>
+            <li>On YouTube Shorts, reopen the comments panel after reloading if needed.</li>
             <li>If a pause appears after the comment is checked again, select “View Comment” if you wish to read it.</li>
           </ol>
           <p>The page does not reload automatically. You can also choose not to view the comment.</p>
